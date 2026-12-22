@@ -23,4 +23,6 @@ This space documents my academic journey, industry exposure, business research a
 - Professional Communication
 
 ## Connect With Me
-- LinkedIn: www.linkedin.com/in/hiba-tasneem-28547b2bb
+<a href="https://www.linkedin.com/in/hiba-tasneem-28547b2bb/" target="_blank">LinkedIn</a>
+
+<a href="https://github.com/hibatasneem07-afk" target="_blank">GitHub</a>
